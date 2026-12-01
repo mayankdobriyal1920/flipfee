@@ -18,6 +18,7 @@ const routes = [
   "/privacy",
   "/terms",
   "/contact",
+  "/faq",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

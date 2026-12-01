@@ -11,10 +11,20 @@ export default function AboutPage() {
         <p>
           It runs entirely in your browser: no accounts, no backend, no database, and your
           inputs are never transmitted. Fee rules are data-driven per marketplace and verified
-          against official US seller documentation.
+          against official US seller documentation, with recorded verification dates.
         </p>
         <p>
-          Independent tool. Not affiliated with or endorsed by any marketplace.
+          The tool is independent and is not affiliated with or endorsed by any marketplace.
+          Marketplace names are used descriptively to identify compatibility.
+        </p>
+        <p>
+          Results are estimates only. Marketplace fees, policies and rates change and may vary
+          by category, seller plan, order conditions, location, shipping method, taxes and
+          promotions. Official marketplace policies always take precedence.
+        </p>
+        <p>
+          We do not provide financial, tax, legal or accounting advice. Verify fees in your
+          marketplace seller account before making business decisions.
         </p>
         <p>
           Contact us at{" "}
