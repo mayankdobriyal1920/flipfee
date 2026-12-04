@@ -4,7 +4,7 @@ export default function AboutPage() {
       <h1 className="text-3xl font-extrabold tracking-tight text-green-900">About</h1>
       <div className="mt-4 max-w-2xl space-y-4 leading-relaxed text-muted">
         <p>
-          Reseller Profit Calculator helps US resellers estimate profit before listing. Enter
+          FlipFee helps US resellers estimate profit before listing. Enter
           your item cost, selling price and shipping once, then compare estimated fees, net
           proceeds, profit, margin and ROI across marketplaces side by side.
         </p>

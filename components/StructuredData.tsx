@@ -4,7 +4,7 @@ export default function StructuredData() {
   const website = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Reseller Profit Calc",
+    name: "FlipFee",
     url: SITE_URL,
     potentialAction: {
       "@type": "SearchAction",
@@ -16,7 +16,7 @@ export default function StructuredData() {
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Reseller Profit Calc",
+    name: "FlipFee",
     url: SITE_URL,
     logo: `${SITE_URL}/logo.png`,
   };

@@ -13,11 +13,11 @@ const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-int
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://flipfee.online"),
   title: {
-    default: "Reseller Profit & Marketplace Fee Calculator",
-    template: "%s | Reseller Profit Calc",
+    default: "FlipFee — Marketplace Fee & Profit Calculator",
+    template: "%s | FlipFee",
   },
   description:
-    "Estimate your profit before you list. Compare fees across eBay, Poshmark, Mercari and Depop.",
+    "Estimate your profit before you list. Compare fees across eBay, Poshmark, Mercari and Depop — free, fast, no signup.",
   alternates: { canonical: "/" },
   icons: [
     { rel: "icon", url: "/favicon.ico", sizes: "48x48 96x96 32x32 16x16", type: "image/x-icon" },
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Reseller Profit Calc",
+    siteName: "FlipFee",
     images: [
       {
         url: "/logo.png",
         width: 256,
         height: 256,
-        alt: "Reseller Profit Calc logo",
+        alt: "FlipFee logo",
       },
     ],
   },

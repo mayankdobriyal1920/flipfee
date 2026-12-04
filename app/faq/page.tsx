@@ -3,7 +3,7 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata = {
   title: "FAQ",
-  description: "Frequently asked questions about the Reseller Profit & Marketplace Fee Calculator.",
+  description: "Frequently asked questions about FlipFee, the free marketplace fee & profit calculator.",
   alternates: { canonical: `${SITE_URL}/faq` },
 };
 

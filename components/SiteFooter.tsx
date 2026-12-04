@@ -18,7 +18,7 @@ export default function SiteFooter() {
           <div className="max-w-md">
             <div className="flex items-center gap-2.5">
               <Image src="/logo.png" alt="" width={28} height={28} className="rounded-md" />
-              <span className="font-bold text-green-800">ResellerProfit</span>
+              <span className="font-bold text-green-800">FlipFee</span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               Estimates only. Marketplace fees change. Not affiliated with eBay, Poshmark,
@@ -34,7 +34,7 @@ export default function SiteFooter() {
           </nav>
         </div>
         <div className="mt-6 border-t border-border pt-4 text-xs text-muted">
-          © {new Date().getFullYear()} Reseller Profit Calculator. All rights reserved.
+          © {new Date().getFullYear()} FlipFee. All rights reserved.
           <br />
           Contact: <a href="mailto:hello@flipfee.online" className="text-green-700 underline">hello@flipfee.online</a>
         </div>

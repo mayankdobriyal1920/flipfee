@@ -16,9 +16,9 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-30 px-3 pt-3 sm:px-6 sm:pt-4">
       <nav className="glass-card mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5">
-          <Image src="/logo.png" alt="Reseller Profit Calc logo" width={34} height={34} className="rounded-lg" />
+          <Image src="/logo.png" alt="FlipFee logo" width={34} height={34} className="rounded-lg" />
           <span className="text-base font-bold tracking-tight text-green-800 sm:text-lg">
-            Reseller<span className="text-green-600">Profit</span>
+            Flip<span className="text-green-600">Fee</span>
           </span>
         </Link>
         <ul className="hidden items-center gap-1 md:flex">
