@@ -4,7 +4,6 @@ import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import CookieConsent from "@/components/CookieConsent";
-import AdSense from "@/components/AdSense";
 import GoogleTagManager from "@/components/GoogleTagManager";
 import StructuredData from "@/components/StructuredData";
 
@@ -52,7 +51,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <StructuredData />
         <CookieConsent />
-        <AdSense />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3366036914417048"
+          crossOrigin="anonymous"
+        />
         <GoogleTagManager />
       </body>
     </html>
