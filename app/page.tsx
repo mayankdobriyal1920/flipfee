@@ -7,6 +7,7 @@ import MarketplaceSelector from "@/components/MarketplaceSelector";
 import ComparisonResults from "@/components/ComparisonResults";
 import FeeBreakdown from "@/components/FeeBreakdown";
 import Disclaimer from "@/components/Disclaimer";
+import AdSlot from "@/components/AdSlot";
 import Breadcrumb from "@/components/Breadcrumb";
 import { MoneyInput, MarketplaceResult } from "@/calculators/types";
 import { MARKETPLACE_ADAPTERS } from "@/data/marketplaceRules";
@@ -71,6 +72,7 @@ export default function Home() {
       </section>
 
       <Disclaimer />
+      <AdSlot className="glass-card p-4" />
       <CalculatorInputs onChange={setInput} initial={initial} />
       <div className="flex justify-end gap-2">
         <button

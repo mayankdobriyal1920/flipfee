@@ -6,6 +6,7 @@ import { solveReverseProfit } from "@/calculators/reverseProfit";
 import { dollarsToCents } from "@/calculators/money";
 import { formatCurrency, formatPercent } from "@/lib/formatCurrency";
 import Disclaimer from "@/components/Disclaimer";
+import AdSlot from "@/components/AdSlot";
 import { MARKETPLACE_ADAPTERS } from "@/data/marketplaceRules";
 
 const MARKETPLACE_LABELS: Record<string, string> = {
@@ -72,6 +73,7 @@ export default function ReverseProfitCalculatorPage() {
         </p>
       </section>
       <Disclaimer />
+      <AdSlot className="glass-card p-4" />
       <section className="glass-card p-5 sm:p-6">
         <div className="grid gap-4 sm:grid-cols-2">
           {field("Desired net profit", desired, setDesired)}

@@ -5,6 +5,7 @@ import CalculatorInputs from "@/components/CalculatorInputs";
 import ComparisonResults from "@/components/ComparisonResults";
 import FeeBreakdown from "@/components/FeeBreakdown";
 import Disclaimer from "@/components/Disclaimer";
+import AdSlot from "@/components/AdSlot";
 import { MoneyInput, MarketplaceResult } from "@/calculators/types";
 import { mercariAdapter } from "@/calculators/mercari";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -27,6 +28,7 @@ export default function MercariFeeCalculatorPage() {
         </p>
       </section>
       <Disclaimer />
+      <AdSlot className="glass-card p-4" />
       <CalculatorInputs onChange={setInput} />
       {input && <ComparisonResults results={results} />}
       {input && results.map((r) => <FeeBreakdown key={r.marketplaceId} result={r} />)}
